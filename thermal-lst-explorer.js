@@ -1,6 +1,6 @@
 // =============================================================================
 // Thermal LST Explorer (Google Earth Engine App) — v3.0 Multi-Sensor
-// Author : Ridho Gustiawan (https://rdhgstwn.vercel.app | https://github.com/rdhgstwn)
+// Author : Ridho Gustiawan (https://rdhgstwn.my.id | https://github.com/rdhgstwn)
 // License: MIT
 //
 // Multi-sensor Land Surface Temperature (°C) explorer supporting:
@@ -805,7 +805,7 @@ var authorRow = ui.Panel([
       margin: '0 8px 0 0',
       backgroundColor: '#00000000'
     },
-    'https://rdhgstwn.vercel.app'
+    'https://rdhgstwn.my.id'
   ),
   ui.Label(
     'GitHub',

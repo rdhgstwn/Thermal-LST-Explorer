@@ -11,7 +11,7 @@
 
 Multi-sensor **Google Earth Engine (GEE)** application to compute, classify, inspect, and export **Land Surface Temperature (LST in °C)** across **42 years of thermal satellite imagery (`1984–2026`)**, combining `30 m` **Landsat 5/7/8/9** with `1 km` daytime and nighttime **MODIS Terra/Aqua** and **NASA VIIRS** products.
 
-**[Open Live GEE App](https://ee-rdhgstwnn18.projects.earthengine.app/view/thermal-lst-explorer)** · **[Portfolio (rdhgstwn.vercel.app)](https://rdhgstwn.vercel.app)**
+**[Open Live GEE App](https://ee-rdhgstwnn18.projects.earthengine.app/view/thermal-lst-explorer)** · **[Portfolio (rdhgstwn.my.id)](https://rdhgstwn.my.id)**
 
 ![Thermal LST Explorer Preview](assets/preview.png)
 
@@ -90,4 +90,4 @@ Open **[ee-rdhgstwnn18.projects.earthengine.app/view/thermal-lst-explorer](https
 
 - **Thermal Imagery:** USGS/NASA Landsat Collection 2 Level 2 (`LT05`, `LE07`, `LC08`, `LC09`), NASA LP DAAC MODIS (`MOD11A2`, `MYD11A2`), and NASA Suomi NPP VIIRS (`VNP21A1D`, `VNP21A1N`).
 - **Administrative Boundaries:** FAO GAUL (`2025` & `2015`) and William & Mary geoLab geoBoundaries (`v6.0.0`).
-- **Source Code:** Licensed under the [MIT License](./LICENSE) — built by [Ridho Gustiawan](https://rdhgstwn.vercel.app) ([@rdhgstwn](https://github.com/rdhgstwn)).
+- **Source Code:** Licensed under the [MIT License](./LICENSE) — built by [Ridho Gustiawan](https://rdhgstwn.my.id) ([@rdhgstwn](https://github.com/rdhgstwn)).
